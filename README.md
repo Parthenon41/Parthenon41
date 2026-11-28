@@ -21,7 +21,7 @@
 
 ## About
 
-I build and ship complete products: mobile apps, web apps, APIs, cloud infrastructure, billing, and store releases. Under **HiveApp Technologies LLC** I have built a family of AI-powered apps, one of them live on the App Store and Google Play. This page shows what I built and how.
+I build and ship complete products: mobile apps, web apps, APIs, cloud infrastructure, billing, and store releases. Under **HiveApp Technologies LLC** I have built a family of AI-powered apps, one of them live on the App Store and Google Play. This page shows what I built and how. Application Source is Private, however, get in touch and I can provide details (see below).
 
 > The application repositories are private, because they hold production code and infrastructure. I'm happy to walk through any of them live, or share code samples on request.
 
